@@ -1,0 +1,211 @@
+     body {
+            margin: 0;
+            background: #000; /* Nền tối để vệt neon nổi bật */
+            color: #fff;
+        }
+
+        .parent {
+            display: grid;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            text-align: center;
+        }
+
+        .div1 h1 {
+            font-family: 'New Amsterdam', sans-serif;
+            font-size: 5rem;
+            text-transform: uppercase;
+        }
+
+        .div1 p {
+            font-family: 'Saira', sans-serif;
+            font-size: 1rem;
+        }
+       
+        
+        .trail {
+            position:fixed;
+            width: 10px;
+            height: 10px;
+            border-radius: 50%;
+            background: radial-gradient(circle, rgba(0, 255, 255, 0.8) 20%, rgba(0, 255, 255, 0) 70%); /* Hiệu ứng neon cyan */
+            box-shadow: 0 0 10px rgba(85, 241, 241, 0.8), 0 0 20px rgba(0, 255, 255, 0.5); /* Ánh sáng neon */
+            pointer-events: none; /* Không tương tác */
+            animation: fadeOut 0.5s linear forwards; /* Mờ dần */
+            z-index: 9999;
+        }
+        @keyframes fadeOut {
+            0% {
+                opacity: 1;
+                transform: scale(1);
+            }
+            100% {
+                opacity: 0;
+                transform: scale(0.5);
+            }
+        }
+         nav {
+            position: absolute;
+            top: 0;
+            width: 100%;
+            background: rgba(15, 14, 14, 0.9);
+            z-index: 1000;
+            padding: 1rem 0;
+            box-shadow: 0 2px 5px rgba(0, 255, 255, 0.2);
+        }
+
+        nav .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0 2rem;
+        }
+
+        nav h1 {
+            font-family: 'New Amsterdam', sans-serif;
+            font-size: 1.8rem;
+            text-transform: uppercase;
+            color: #0ff;
+            text-shadow: 0 0 10px rgba(0, 255, 255, 0.8);
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+            margin: 0;
+            padding: 0;
+        }
+
+        nav ul li {
+            margin-left: 2rem;
+        }
+
+        nav ul li a {
+            color: #fff;
+            font-family: 'Saira', sans-serif;
+            font-size: 1rem;
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+
+        nav ul li a:hover {
+            color: #0ff;
+            text-shadow: 0 0 5px rgba(0, 255, 255, 0.6);
+        }
+
+        @media (max-width: 768px) {
+            nav .container {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            nav ul {
+                margin-top: 1rem;
+                flex-direction: column;
+                gap: 1rem;
+            }
+
+            nav ul li {
+                margin-left: 0;
+            }
+
+            .div1 h1 {
+                font-size: 3rem;
+            }
+        }
+        
+        .container1{
+            font-size: larger;
+            font-family: 'Saira', sans-serif;
+            
+        }
+        .container1 {
+        display: grid;
+        background-color: #0F0E0E;
+        text-align: center;
+        }
+
+        .div3 img{
+            height: 50%;
+            width: auto;
+            box-shadow: 0 6px 18px rgba(41, 36, 36, 0.1);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .div3 img:hover {
+            transform: translateX(-3px);
+            box-shadow: 0 8px 24px #064232;
+        }
+        .div4 img{
+            height: 50%;
+            width: auto;
+            box-shadow: 0 6px 18px rgba(41, 36, 36, 0.1);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .div4 img:hover {
+            transform: translateX(-3px);
+            box-shadow: 0 8px 24px #064232;
+        }
+        .container2{
+            background-color: #000;
+            font-family: 'Saira', sans-serif;
+            font-weight: 400;
+            font-style: normal;
+            justify-content: center;
+            text-align: center;
+            display: grid;
+        }
+        .container2 img{
+            margin-top: 1rem;
+            height: 70px;
+            width: auto;
+        }
+        #p1{
+            text-align: left;
+            margin-bottom: 2rem;
+            padding: 2rem;
+        }
+        #p2{
+            text-align: center;
+            margin-top: 2rem;
+            margin-bottom: 2rem;
+            padding: 2rem;
+        }
+        #p3{
+            margin-top: 2rem;
+            margin-bottom: 2rem;
+            text-align: right;
+            padding: 2rem;
+        }
+        .div7 img {
+            height: 50%;
+            width: auto;
+            box-shadow: 0 6px 18px rgba(41, 36, 36, 0.1);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .div7 img:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 24px #064232;
+        }
+        header, nav, div {
+            opacity: 0;
+            animation: fadeInUp 1.5s ease-in forwards;
+        }
+
+        /* Tùy chỉnh thời gian delay nếu cần */
+        header { animation-delay: 0.3s; }
+        nav { animation-delay: 0.6s; }
+        div { animation-delay: 1s; }
+
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
